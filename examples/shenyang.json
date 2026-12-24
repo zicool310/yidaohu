@@ -1,0 +1,202 @@
+{
+  "title": "沈阳 · 一道弧",
+  "city": "沈阳",
+  "spec": {
+    "width": 1920,
+    "height": 1080,
+    "apex_y": 0.5,
+    "edge_y": 0.72
+  },
+  "style": "正面平视、严格左右对称、85mm 长焦压缩，无广角畸变、无斜角度；青蓝阴影 + 暖金高光，高饱和但克制，细腻胶片颗粒；禁止荧光色、霓虹、HDR 过锐、塑料油光、多道弧线、完整远景、微距糊满、建筑变形、拼贴",
+  "shots": [
+    {
+      "title": "沈阳故宫",
+      "category": "landmark",
+      "arc_surface": "金色琉璃瓦屋面形成的弧面，瓦当与脊兽纹理清晰",
+      "peek": "大政殿屋脊一角",
+      "title_en": "SHENYANG IMPERIAL PALACE",
+      "duration": 1.9,
+      "notes": ""
+    },
+    {
+      "title": "盛京宫灯",
+      "category": "culture",
+      "arc_surface": "红色宫灯灯体本身的弧面，流苏垂在弧下",
+      "peek": "深色屋檐剪影",
+      "title_en": "SHENGJING PALACE LANTERN",
+      "duration": 1.9,
+      "notes": ""
+    },
+    {
+      "title": "沈阳鸡架",
+      "category": "food",
+      "arc_surface": "炭火与烤鸡架堆成的暖色弧丘，油光与火星",
+      "peek": "一缕青烟",
+      "title_en": "SHENYANG CHICKEN RACK",
+      "duration": 1.9,
+      "notes": ""
+    },
+    {
+      "title": "辽宁彩电塔",
+      "category": "landmark",
+      "arc_surface": "金色穹顶弧面实心填满下半部",
+      "peek": "飞碟形塔楼与红白天线，塔身下段不露",
+      "title_en": "LIAONING TV TOWER",
+      "duration": 1.9,
+      "notes": ""
+    },
+    {
+      "title": "东北大鼓",
+      "category": "culture",
+      "arc_surface": "红色鼓身与鼓面形成的弧面",
+      "peek": "鼓手上半身与举起的鼓槌",
+      "title_en": "NORTHEAST DRUM",
+      "duration": 1.9,
+      "notes": ""
+    },
+    {
+      "title": "老四季抻面",
+      "category": "food",
+      "arc_surface": "面条堆成的穹顶弧面，单根面条清晰",
+      "peek": "筷子挑起一束面",
+      "title_en": "HAND-PULLED NOODLES",
+      "duration": 1.9,
+      "notes": ""
+    },
+    {
+      "title": "方圆大厦",
+      "category": "landmark",
+      "arc_surface": "铜钱形立面上沿自身的弧，幕墙放大横贯全宽",
+      "peek": "方孔居中，只露建筑上半部",
+      "title_en": "FANGYUAN BUILDING",
+      "duration": 1.9,
+      "notes": ""
+    },
+    {
+      "title": "二人转",
+      "category": "culture",
+      "arc_surface": "红色扇面展开形成的弧面",
+      "peek": "演员的手与扇骨",
+      "title_en": "ERRENZHUAN",
+      "duration": 1.9,
+      "notes": ""
+    },
+    {
+      "title": "老边饺子",
+      "category": "food",
+      "arc_surface": "蒸笼与饺子形成的弧面，褶纹清晰",
+      "peek": "升起的蒸汽",
+      "title_en": "LAOBIAN DUMPLINGS",
+      "duration": 1.9,
+      "notes": ""
+    },
+    {
+      "title": "盛京大剧院",
+      "category": "landmark",
+      "arc_surface": "钻石形玻璃外壳自身的弧面，幕墙反光",
+      "peek": "外壳顶部尖角",
+      "title_en": "SHENGJING GRAND THEATRE",
+      "duration": 1.9,
+      "notes": ""
+    },
+    {
+      "title": "沈阳剪纸",
+      "category": "culture",
+      "arc_surface": "红色剪纸弧形纹样铺满弧面",
+      "peek": "剪刀尖与一片纸屑",
+      "title_en": "PAPER CUTTING",
+      "duration": 1.9,
+      "notes": ""
+    },
+    {
+      "title": "冻梨",
+      "category": "food",
+      "arc_surface": "冻梨梨身弧面，冰霜与果皮质感",
+      "peek": "梨梗居中",
+      "title_en": "FROZEN PEAR",
+      "duration": 1.9,
+      "notes": ""
+    },
+    {
+      "title": "沈阳站",
+      "category": "landmark",
+      "arc_surface": "绿色站房穹顶上沿的弧",
+      "peek": "钟楼顶部",
+      "title_en": "SHENYANG STATION",
+      "duration": 1.9,
+      "notes": ""
+    },
+    {
+      "title": "玉猪龙",
+      "category": "culture",
+      "arc_surface": "玉猪龙玉身弯曲成的弧面，玉质温润",
+      "peek": "龙首",
+      "title_en": "JADE PIG DRAGON",
+      "duration": 1.9,
+      "notes": ""
+    },
+    {
+      "title": "八王寺汽水",
+      "category": "food",
+      "arc_surface": "玻璃汽水瓶肩部的弧面，气泡上升",
+      "peek": "瓶盖与一串气泡",
+      "title_en": "BAWANGSI SODA",
+      "duration": 1.9,
+      "notes": ""
+    },
+    {
+      "title": "张氏帅府",
+      "category": "landmark",
+      "arc_surface": "大青楼穹顶的弧面",
+      "peek": "青砖立面局部与窗框",
+      "title_en": "ZHANG'S MANSION",
+      "duration": 1.9,
+      "notes": ""
+    },
+    {
+      "title": "评剧头面",
+      "category": "culture",
+      "arc_surface": "头面珠饰连成的弧线，珠光细腻",
+      "peek": "演员侧影局部",
+      "title_en": "PINGJU HEADDRESS",
+      "duration": 1.9,
+      "notes": ""
+    },
+    {
+      "title": "西塔冷面",
+      "category": "food",
+      "arc_surface": "冷面碗中汤面形成的弧面，荞麦面纹理",
+      "peek": "半个鸡蛋与辣白菜，只出现一份",
+      "title_en": "XITA COLD NOODLES",
+      "duration": 1.9,
+      "notes": ""
+    },
+    {
+      "title": "浑河大桥",
+      "category": "landmark",
+      "arc_surface": "桥拱上沿的弧，钢结构质感",
+      "peek": "斜拉索与桥塔顶部",
+      "title_en": "HUNHE BRIDGE",
+      "duration": 1.9,
+      "notes": ""
+    },
+    {
+      "title": "北市场庙会",
+      "category": "culture",
+      "arc_surface": "红灯笼群下沿连成的弧面，暖光",
+      "peek": "庙会屋檐一角",
+      "title_en": "BEISHICHANG TEMPLE FAIR",
+      "duration": 1.9,
+      "notes": ""
+    },
+    {
+      "title": "中街冰点",
+      "category": "food",
+      "arc_surface": "冰淇淋球的弧面，奶油纹理",
+      "peek": "华夫筒尖",
+      "title_en": "ZHONGJIE ICE CREAM",
+      "duration": 1.9,
+      "notes": ""
+    }
+  ]
+}
